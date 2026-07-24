@@ -1,10 +1,5 @@
 ## Hi there 👋
 
-<h1 align="center">
-
-![Jesse's github stats](https://github-readme-stats.vercel.app/api?username=gerardo-lopez-dev&show_icons=true)
-
-</h1>
 
 
 <!--
