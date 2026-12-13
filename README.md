@@ -11,11 +11,11 @@
 
 ## Sobre mí
 
-Soy desarrollador backend en Asunción, Paraguay. Empecé con Oracle (SQL, PL/SQL, Forms & Reports) y desde 2022 trabajo con Java y Spring Boot en **ITGF Bankitti**, un core bancario para entidades financieras de Latinoamérica, en ITTI Digital.
+Soy desarrollador backend en Asunción, Paraguay. Empecé con Oracle (SQL, PL/SQL, Forms & Reports) y de 2022 a 2026 trabajé con Java y Spring Boot en **ITGF Bankitti**, un core bancario para entidades financieras de Latinoamérica, en ITTI Digital.
 
 - 🏦 Conozco el dominio financiero desde adentro: operaciones monetarias, pago de salarios y proveedores, cobro de jubilaciones.
 - 🧱 Microservicios con arquitectura hexagonal, idempotencia, integraciones REST y mensajería con AWS SQS.
-- 🤖 En ITTI fui **Champion** de IA y **Champion Multiplier**: capacité a quienes serían Champions en desarrollo asistido por IA.
+- 🤖 En ITTI fui **Champion de IA** y luego **Champion Multiplier**: capacité a los futuros Champions en desarrollo asistido por IA.
 - 📐 Trabajo con Spec-Driven Development: especificación primero, pruebas antes de la implementación, decisiones escritas.
 
 ## Stack
