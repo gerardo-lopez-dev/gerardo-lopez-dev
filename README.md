@@ -32,7 +32,7 @@ Soy desarrollador backend en Asunción, Paraguay. Empecé con Oracle (SQL, PL/SQ
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqubeserver&logoColor=white)
 ![New Relic](https://img.shields.io/badge/New%20Relic-1CE783?style=flat-square&logo=newrelic&logoColor=black)
 
-También exploro **C#** y **Go**, con la misma arquitectura en distintos lenguajes.
+También exploro **C#** y **Go**.
 
 ## Proyectos públicos
 
@@ -40,8 +40,6 @@ También exploro **C#** y **Go**, con la misma arquitectura en distintos lenguaj
 |---|---|---|
 | [**transferencias-banco-prueba**](https://github.com/gerardo-lopez-dev/transferencias-banco-prueba) | Módulo web de transferencias con frontend, BFF y API, y contratos OpenAPI first | Java 21 · Spring Boot · React · TypeScript |
 | [**users-currency-csharp-cqrs**](https://github.com/gerardo-lopez-dev/users-currency-csharp-cqrs) | API de usuarios, direcciones y divisas con CQRS | C# · .NET 10 · EF Core |
-| [**ports-and-adapters-java**](https://github.com/gerardo-lopez-dev/ports-and-adapters-java) | Arquitectura hexagonal (puertos y adaptadores) | Java · Spring Boot |
-| [**ports-and-adapters-go**](https://github.com/gerardo-lopez-dev/ports-and-adapters-go) | La misma arquitectura hexagonal | Go |
 
 ## Cómo trabajo con IA
 
